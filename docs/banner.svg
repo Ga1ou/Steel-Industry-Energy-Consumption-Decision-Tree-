@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">Decision Tree</title>
+  <desc id="d">Banner: a decision tree with one root, two branches and four leaves, next to a lightning bolt.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="820" cy="60" r="170" fill="#CFE6DC"/><circle cx="520" cy="350" r="120" fill="#F8E6B8"/>
+<path d="M700 110 L620 170" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/><path d="M700 110 L790 170" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/><path d="M620 208 L566 262" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/><path d="M620 208 L670 262" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/><path d="M790 208 L744 262" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/><path d="M790 208 L842 262" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/><rect x="615" y="73" width="170" height="38" rx="19" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/><text x="700" y="97" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#1F3B3A">用電量 &gt; 50？</text><rect x="565" y="171" width="110" height="38" rx="19" fill="#D6E8EE" stroke="#1F3B3A" stroke-width="4"/><text x="620" y="195" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#1F3B3A">週末？</text><rect x="735" y="171" width="110" height="38" rx="19" fill="#D6E8EE" stroke="#1F3B3A" stroke-width="4"/><text x="790" y="195" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#1F3B3A">尖峰？</text><circle cx="566" cy="282" r="22" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="4"/><circle cx="670" cy="282" r="22" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/><circle cx="744" cy="282" r="22" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="4"/><circle cx="842" cy="282" r="22" fill="#E9B44C" stroke="#1F3B3A" stroke-width="4"/><path d="M940 96 L900 186 H930 L908 262 L972 160 H940 Z" fill="#E9B44C" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">PYTHON · SCIKIT-LEARN</text>
+    <text x="62" y="166" class="serif" font-size="46" font-weight="700" fill="#1F3B3A">Decision Tree</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">用決策樹預測鋼鐵廠的用電量</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="71" height="34" rx="17" fill="#F6DCD2"/><text x="100" y="256" text-anchor="middle" fill="#1F3B3A">決策樹</text><rect x="147" y="234" width="71" height="34" rx="17" fill="#CFE6DC"/><text x="182" y="256" text-anchor="middle" fill="#1F3B3A">用電量</text><rect x="230" y="234" width="106" height="34" rx="17" fill="#D6E8EE"/><text x="283" y="256" text-anchor="middle" fill="#1F3B3A">UCI 資料集</text></g>
+  </g>
+</svg>
